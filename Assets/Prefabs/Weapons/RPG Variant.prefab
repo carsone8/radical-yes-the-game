@@ -1,0 +1,159 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &7008692521632642388
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 38873647854759194, guid: 3ada7ff4396962149bf5435322479e74, type: 3}
+      propertyPath: m_Radius
+      value: 0.4705272
+      objectReference: {fileID: 0}
+    - target: {fileID: 38873647854759194, guid: 3ada7ff4396962149bf5435322479e74, type: 3}
+      propertyPath: m_Offset.x
+      value: 0.23
+      objectReference: {fileID: 0}
+    - target: {fileID: 38873647854759194, guid: 3ada7ff4396962149bf5435322479e74, type: 3}
+      propertyPath: m_Offset.y
+      value: -0.029472789
+      objectReference: {fileID: 0}
+    - target: {fileID: 1128856001748061564, guid: 3ada7ff4396962149bf5435322479e74, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1128856001748061564, guid: 3ada7ff4396962149bf5435322479e74, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1128856001748061564, guid: 3ada7ff4396962149bf5435322479e74, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1128856001748061564, guid: 3ada7ff4396962149bf5435322479e74, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1128856001748061564, guid: 3ada7ff4396962149bf5435322479e74, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1128856001748061564, guid: 3ada7ff4396962149bf5435322479e74, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2288814122656899650, guid: 3ada7ff4396962149bf5435322479e74, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: d4613bf8c6d446c48bceea7c3881ec69, type: 3}
+    - target: {fileID: 2315973906707952806, guid: 3ada7ff4396962149bf5435322479e74, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 2315973906707952806, guid: 3ada7ff4396962149bf5435322479e74, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4178062267228422431, guid: 3ada7ff4396962149bf5435322479e74, type: 3}
+      propertyPath: maxAmmo
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4178062267228422431, guid: 3ada7ff4396962149bf5435322479e74, type: 3}
+      propertyPath: shootSFX
+      value: 
+      objectReference: {fileID: 8300000, guid: dd23e0371591c8f4eb0ff1ead14b054d, type: 3}
+    - target: {fileID: 4178062267228422431, guid: 3ada7ff4396962149bf5435322479e74, type: 3}
+      propertyPath: joltAmount
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4178062267228422431, guid: 3ada7ff4396962149bf5435322479e74, type: 3}
+      propertyPath: bulletObject
+      value: 
+      objectReference: {fileID: 2360251866456995457, guid: 7a13d64d0cbb46f4d9554d459bf802e4, type: 3}
+    - target: {fileID: 4178062267228422431, guid: 3ada7ff4396962149bf5435322479e74, type: 3}
+      propertyPath: weaponUISprite
+      value: 
+      objectReference: {fileID: 21300000, guid: d4613bf8c6d446c48bceea7c3881ec69, type: 3}
+    - target: {fileID: 4178062267228422431, guid: 3ada7ff4396962149bf5435322479e74, type: 3}
+      propertyPath: weaponCrosshair
+      value: 
+      objectReference: {fileID: 2800000, guid: 36c34e81dc37f904e8c12a15abf9f722, type: 3}
+    - target: {fileID: 4178062267228422431, guid: 3ada7ff4396962149bf5435322479e74, type: 3}
+      propertyPath: weaponExplosion
+      value: 
+      objectReference: {fileID: 8135894435074866239, guid: b7472905ef3baaa47b2524db0b82b36f, type: 3}
+    - target: {fileID: 4178062267228422431, guid: 3ada7ff4396962149bf5435322479e74, type: 3}
+      propertyPath: weaponThrowSpeed
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4178062267228422431, guid: 3ada7ff4396962149bf5435322479e74, type: 3}
+      propertyPath: gunDeathExplosion
+      value: 
+      objectReference: {fileID: 8135894435074866239, guid: b7472905ef3baaa47b2524db0b82b36f, type: 3}
+    - target: {fileID: 4178062267228422431, guid: 3ada7ff4396962149bf5435322479e74, type: 3}
+      propertyPath: explosionScaleIncPB
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 4178062267228422431, guid: 3ada7ff4396962149bf5435322479e74, type: 3}
+      propertyPath: secondsBetweenShots
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 4178062267228422431, guid: 3ada7ff4396962149bf5435322479e74, type: 3}
+      propertyPath: spinSpeedWhenThrown
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4178062267228422431, guid: 3ada7ff4396962149bf5435322479e74, type: 3}
+      propertyPath: explosionDamageIncPB
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4178062267228422431, guid: 3ada7ff4396962149bf5435322479e74, type: 3}
+      propertyPath: explosionScreenshakeIncPB
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4178062267228422431, guid: 3ada7ff4396962149bf5435322479e74, type: 3}
+      propertyPath: explosionScaleIncreasePerBullet
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4178062267228422431, guid: 3ada7ff4396962149bf5435322479e74, type: 3}
+      propertyPath: explosionDamageIncreasePerBullet
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4227164935818083096, guid: 3ada7ff4396962149bf5435322479e74, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: 351c303a4a7191646809d018888f6a49, type: 2}
+    - target: {fileID: 5807038034820208811, guid: 3ada7ff4396962149bf5435322479e74, type: 3}
+      propertyPath: m_Name
+      value: RPG Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 8991356208788272466, guid: 3ada7ff4396962149bf5435322479e74, type: 3}
+      propertyPath: m_Size.x
+      value: 0.86265016
+      objectReference: {fileID: 0}
+    - target: {fileID: 8991356208788272466, guid: 3ada7ff4396962149bf5435322479e74, type: 3}
+      propertyPath: m_Size.y
+      value: 0.55369663
+      objectReference: {fileID: 0}
+    - target: {fileID: 8991356208788272466, guid: 3ada7ff4396962149bf5435322479e74, type: 3}
+      propertyPath: m_Offset.x
+      value: 0.26461267
+      objectReference: {fileID: 0}
+    - target: {fileID: 8991356208788272466, guid: 3ada7ff4396962149bf5435322479e74, type: 3}
+      propertyPath: m_Offset.y
+      value: -0.05650793
+      objectReference: {fileID: 0}
+    - target: {fileID: 8991356208788272466, guid: 3ada7ff4396962149bf5435322479e74, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.x
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8991356208788272466, guid: 3ada7ff4396962149bf5435322479e74, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.y
+      value: 2
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 3ada7ff4396962149bf5435322479e74, type: 3}
